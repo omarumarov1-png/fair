@@ -1,0 +1,119 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Бизнес-ярмарка QSBI</title>
+<meta name="description" content="Регистрация участников праздничной бизнес-ярмарки QSBI в честь Дня Независимости Казахстана — 18 декабря, 12:00.">
+<meta property="og:title" content="Бизнес-ярмарка QSBI · 18 декабря · 12:00"><meta property="og:image" content="https://omarumarov1-png.github.io/qsbi-fair/og.png"><meta property="og:description" content="Регистрация участников ярмарки в честь Дня Независимости Казахстана">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#00AFCA;--deep:#0089A6;--night:#05445A;--gold:#FEC50C;--paper:#fff;--line:#CFE9EF;--soft:#EEF9FB;--ink:#0D2F3B;--mut:#5B7883;--bad:#C4362B}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;font:16px/1.55 Montserrat,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--soft);overflow-x:clip}
+.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(circle at 80% 30%,#2BC4DC,var(--sky) 40%,var(--deep));padding:48px max(20px,env(safe-area-inset-left)) 120px}
+.orn{position:absolute;left:14px;top:0;width:30px;height:100%}
+.sun{position:absolute;right:-60px;top:-50px;width:min(380px,70vw);opacity:.95}
+.in{max-width:760px;margin:0 auto;position:relative}
+.k{font-weight:700;color:#FFE38A;font-size:15px;letter-spacing:.04em}
+h1{font-weight:900;font-size:clamp(38px,8vw,72px);line-height:1;margin:12px 0 10px;text-shadow:0 4px 18px rgba(0,60,90,.25)}
+.lead{font-size:clamp(17px,2.4vw,21px);font-weight:600;max-width:34ch;margin:0 0 22px;color:#EAFBFF}
+.chips{display:flex;flex-wrap:wrap;gap:10px}.chips span{background:var(--gold);color:var(--night);font-weight:800;font-size:17px;padding:9px 18px;border-radius:99px}
+.chips span.o{background:rgba(255,255,255,.16);color:#fff;border:2px solid rgba(255,255,255,.5)}
+main{max-width:760px;margin:-84px auto 40px;padding:0 16px;position:relative}
+.card{background:var(--paper);border-radius:22px;box-shadow:0 18px 40px rgba(5,68,90,.14);padding:26px clamp(18px,4vw,36px)}
+.about{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-bottom:26px}
+.about div{background:var(--soft);border-radius:14px;padding:12px 14px;font-size:14.5px;color:var(--mut)}.about b{display:block;color:var(--night);font-size:15.5px}
+h2{font-size:24px;margin:4px 0 4px;color:var(--night)}.sub{color:var(--mut);margin:0 0 18px;font-size:14.5px}
+label.f{display:block;margin:18px 0 0;font-weight:700;color:var(--night)}label.f small{font-weight:500;color:var(--mut)}
+.req::after{content:" *";color:var(--bad)}
+input[type=text],input[type=tel],textarea,select{width:100%;margin-top:7px;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px}
+textarea{min-height:92px;resize:vertical}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--sky);box-shadow:0 0 0 4px rgba(0,175,202,.18)}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.opts label{cursor:pointer}.opts input{position:absolute;opacity:0;pointer-events:none}
+.opts span{display:inline-flex;align-items:center;min-height:44px;padding:9px 16px;border:2px solid var(--line);border-radius:99px;font-weight:600;font-size:15px;background:#fff;transition:.15s}
+.opts input:checked+span{background:var(--sky);border-color:var(--sky);color:#fff}
+.opts input:focus-visible+span{box-shadow:0 0 0 4px rgba(0,175,202,.3)}
+.err{color:var(--bad);font-size:13.5px;font-weight:600;margin-top:5px;min-height:0}
+#team[hidden]{display:none}
+button.go{margin-top:28px;width:100%;border:0;border-radius:16px;background:var(--gold);color:var(--night);font:inherit;font-weight:900;font-size:19px;padding:17px;cursor:pointer;box-shadow:0 8px 20px rgba(254,197,12,.35)}
+button.go:hover{filter:brightness(1.04)}button.go:disabled{opacity:.6;cursor:wait}
+.done{text-align:center;padding:30px 10px}.done .sun{position:static;width:120px;margin:0 auto 8px;display:block}
+.done h2{font-size:28px}.done p{color:var(--mut);max-width:36ch;margin:6px auto 18px}
+.row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}.tips{text-align:left;max-width:380px;margin:22px auto 0;color:var(--mut);font-size:14.5px;padding-left:20px}.tips li{margin:4px 0}
+.ghost{background:none;border:2px solid var(--line);border-radius:12px;padding:11px 18px;font:inherit;font-weight:700;color:var(--deep);cursor:pointer}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:0 16px 30px}
+@media(max-width:560px){.hero{padding-top:34px;padding-left:56px}.sun{right:-110px;top:-90px;opacity:.9}}
+@media(prefers-reduced-motion:no-preference){.sun{animation:spin 90s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.done .sun{animation:none}}
+</style></head><body>
+<header class="hero"><svg class="orn" viewBox="0 0 40 400" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><defs><pattern id="o" width="40" height="56" patternUnits="userSpaceOnUse"><path d="M20 4C32 4 35 17 26 20 20 22 17 17 22 15M20 4C8 4 5 17 14 20 20 22 23 17 18 15M20 52C32 52 35 39 26 36 20 34 17 39 22 41M20 52C8 52 5 39 14 36 20 34 23 39 18 41M20 20V36M11 28H29" fill="none" stroke="var(--gold)" stroke-width="2.4" stroke-linecap="round"/></pattern></defs><rect width="40" height="400" fill="url(#o)"/></svg><svg class="sun" viewBox="0 0 200 200" aria-hidden="true"><g fill="var(--gold)"><polygon points="173.9,96.3 196.0,100.0 173.9,103.7"/><polygon points="173.2,110.8 194.2,118.7 171.8,118.0"/><polygon points="169.7,124.9 188.7,136.7 166.9,131.7"/><polygon points="163.5,138.0 179.8,153.3 159.4,144.1"/><polygon points="154.9,149.6 167.9,167.9 149.6,154.9"/><polygon points="144.1,159.4 153.3,179.8 138.0,163.5"/><polygon points="131.7,166.9 136.7,188.7 124.9,169.7"/><polygon points="118.0,171.8 118.7,194.2 110.8,173.2"/><polygon points="103.7,173.9 100.0,196.0 96.3,173.9"/><polygon points="89.2,173.2 81.3,194.2 82.0,171.8"/><polygon points="75.1,169.7 63.3,188.7 68.3,166.9"/><polygon points="62.0,163.5 46.7,179.8 55.9,159.4"/><polygon points="50.4,154.9 32.1,167.9 45.1,149.6"/><polygon points="40.6,144.1 20.2,153.3 36.5,138.0"/><polygon points="33.1,131.7 11.3,136.7 30.3,124.9"/><polygon points="28.2,118.0 5.8,118.7 26.8,110.8"/><polygon points="26.1,103.7 4.0,100.0 26.1,96.3"/><polygon points="26.8,89.2 5.8,81.3 28.2,82.0"/><polygon points="30.3,75.1 11.3,63.3 33.1,68.3"/><polygon points="36.5,62.0 20.2,46.7 40.6,55.9"/><polygon points="45.1,50.4 32.1,32.1 50.4,45.1"/><polygon points="55.9,40.6 46.7,20.2 62.0,36.5"/><polygon points="68.3,33.1 63.3,11.3 75.1,30.3"/><polygon points="82.0,28.2 81.3,5.8 89.2,26.8"/><polygon points="96.3,26.1 100.0,4.0 103.7,26.1"/><polygon points="110.8,26.8 118.7,5.8 118.0,28.2"/><polygon points="124.9,30.3 136.7,11.3 131.7,33.1"/><polygon points="138.0,36.5 153.3,20.2 144.1,40.6"/><polygon points="149.6,45.1 167.9,32.1 154.9,50.4"/><polygon points="159.4,55.9 179.8,46.7 163.5,62.0"/><polygon points="166.9,68.3 188.7,63.3 169.7,75.1"/><polygon points="171.8,82.0 194.2,81.3 173.2,89.2"/><circle cx="100" cy="100" r="66"/></g></svg><div class="in">
+<div class="k">QSBI · Тәуелсіздік күні</div>
+<h1>Бизнес-ярмарка</h1>
+<p class="lead">Праздничная школьная ярмарка в честь Дня Независимости Республики Казахстан</p>
+<div class="chips"><span>18 декабря · 12:00</span><span class="o">Регистрация участников</span><span class="o" id="left" hidden></span></div>
+</div></header>
+<main><div class="card" id="card">
+<div class="about">
+<div><b>Сделайте товар</b>своими руками: handmade, выпечка, сувениры, игры или услуги</div>
+<div><b>Оформите площадку</b>яркую, с названием и ценами — чтобы привлечь покупателей</div>
+<div><b>Продавайте</b>и попробуйте себя в роли настоящего предпринимателя</div>
+</div>
+<h2>Заявка участника</h2><p class="sub">Заполните за 2 минуты. Поля со звёздочкой обязательны.</p>
+<form id="f" novalidate>
+<label class="f req" for="name">Фамилия и имя</label><input type="text" id="name" name="name" autocomplete="name" maxlength="80"><div class="err" data-for="name"></div>
+<div class="f req" style="font-weight:700;color:var(--night);margin-top:18px">Класс</div>
+<div class="opts" id="grade"><label><input type="radio" name="grade" value="5"><span>5 класс</span></label><label><input type="radio" name="grade" value="6"><span>6 класс</span></label><label><input type="radio" name="grade" value="7"><span>7 класс</span></label><label><input type="radio" name="grade" value="8"><span>8 класс</span></label><label><input type="radio" name="grade" value="9"><span>9 класс</span></label><label><input type="radio" name="grade" value="10"><span>10 класс</span></label><label><input type="radio" name="grade" value="11"><span>11 класс</span></label></div><div class="err" data-for="grade"></div>
+<div class="f req" style="font-weight:700;color:var(--night);margin-top:18px">Как вы участвуете?</div>
+<div class="opts" id="mode"><label><input type="radio" name="mode" value="Один"><span>Один</span></label><label><input type="radio" name="mode" value="В команде"><span>В команде</span></label></div><div class="err" data-for="mode"></div>
+<div id="team" hidden><label class="f" for="members">Участники команды <small>— ФИО и класс каждого</small></label><textarea id="members" name="members" maxlength="600"></textarea></div>
+<label class="f req" for="biz">Название бизнеса или площадки</label><input type="text" id="biz" name="biz" maxlength="80" placeholder="например, «Сладкий Шанырак»"><div class="err" data-for="biz"></div>
+<label class="f req" for="what">Что вы будете продавать?</label><textarea id="what" name="what" maxlength="600" placeholder="Опишите товар или услугу"></textarea><div class="err" data-for="what"></div>
+<div class="f req" style="font-weight:700;color:var(--night);margin-top:18px">Категория</div>
+<div class="opts" id="cat"><label><input type="radio" name="cat" value="Handmade и сувениры"><span>Handmade и сувениры</span></label><label><input type="radio" name="cat" value="Еда и напитки"><span>Еда и напитки</span></label><label><input type="radio" name="cat" value="Услуги и игры"><span>Услуги и игры</span></label><label><input type="radio" name="cat" value="Национальный колорит"><span>Национальный колорит</span></label><label><input type="radio" name="cat" value="Другое"><span>Другое</span></label></div><div class="err" data-for="cat"></div>
+<label class="f" for="price">Примерная цена <small>— в тенге</small></label><input type="text" id="price" name="price" inputmode="numeric" maxlength="40" placeholder="например, 500–1000 ₸">
+<div class="f" style="font-weight:700;color:var(--night);margin-top:18px">Что нужно для площадки?</div>
+<div class="opts" id="need"><label><input type="checkbox" name="need" value="Стол"><span>Стол</span></label><label><input type="checkbox" name="need" value="Стул"><span>Стул</span></label><label><input type="checkbox" name="need" value="Розетка"><span>Розетка</span></label><label><input type="checkbox" name="need" value="Ничего не нужно"><span>Ничего не нужно</span></label></div>
+<label class="f req" for="contact">Телефон или Telegram</label><input type="tel" id="contact" name="contact" maxlength="60" placeholder="+7 7__ ___ __ __ или @username"><div class="err" data-for="contact"></div>
+<button class="go" type="submit" id="go">Отправить заявку</button>
+<div class="err" id="neterr" style="text-align:center"></div>
+</form></div></main>
+<footer>Департамент бизнес-образования QSBI · Ждём всех желающих!</footer>
+<script>
+{
+// Google Form wiring: public form id + entry ids of each question
+const FORM = "1FAIpQLSfIioYZYh4WkxHYund_oL3zAK0O2Ib2Kq0i27iYPuodZqCCmw";
+const E = {name:"entry.848315849",grade:"entry.1952995614",mode:"entry.1650121681",members:"entry.691115374",biz:"entry.1552266798",what:"entry.83004057",cat:"entry.838482943",price:"entry.1574789921",need:"entry.1255403715",contact:"entry.658651410"};
+const f = document.getElementById("f"), $ = (id) => document.getElementById(id);
+const fair = new Date(2026, 11, 18, 12, 0), now = new Date(), days = Math.ceil((new Date(2026, 11, 18) - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5);
+if (days > 0) { $("left").hidden = false; $("left").textContent = days === 1 ? "Ярмарка завтра!" : `До ярмарки ${days} ${days % 10 === 1 && days % 100 !== 11 ? "день" : [2,3,4].includes(days % 10) && ![12,13,14].includes(days % 100) ? "дня" : "дней"}`; }
+else if (days === 0) { $("left").hidden = false; $("left").textContent = "Ярмарка сегодня!"; }
+const KEY = "qsbi-fair-draft";
+const saveDraft = () => { try { const o = {}; for (const el of f.elements) if (el.name) { if (el.type === "radio" || el.type === "checkbox") { if (el.checked) (o[el.name] = o[el.name] || []).push(el.value); } else o[el.name] = el.value; } localStorage.setItem(KEY, JSON.stringify(o)); } catch (x) {} };
+try { const o = JSON.parse(localStorage.getItem(KEY) || "null"); if (o) for (const el of f.elements) if (el.name in o) { if (el.type === "radio" || el.type === "checkbox") el.checked = o[el.name].includes(el.value); else el.value = o[el.name]; } } catch (x) {}
+$("team").hidden = (f.querySelector('input[name="mode"]:checked') || {}).value !== "В команде";
+f.addEventListener("input", saveDraft); f.addEventListener("change", saveDraft);
+f.addEventListener("change", (e) => { if (e.target.name === "need" && e.target.value === "Ничего не нужно" && e.target.checked) f.querySelectorAll('input[name="need"]').forEach((x) => { if (x !== e.target) x.checked = false; }); else if (e.target.name === "need" && e.target.checked) f.querySelector('input[value="Ничего не нужно"]').checked = false; if (e.target.name) err(e.target.name, ""); });
+const val = (n) => (f.querySelector(`input[name="${n}"]:checked`) || {}).value || "";
+f.addEventListener("change", (e) => { if (e.target.name === "mode") $("team").hidden = e.target.value !== "В команде"; });
+function err(k, m) { const el = f.querySelector(`.err[data-for="${k}"]`); if (el) el.textContent = m || ""; }
+f.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const d = { name: $("name").value.trim(), grade: val("grade"), mode: val("mode"), members: $("members").value.trim(), biz: $("biz").value.trim(),
+    what: $("what").value.trim(), cat: val("cat"), price: $("price").value.trim(), need: [...f.querySelectorAll('input[name="need"]:checked')].map((x) => x.value), contact: $("contact").value.trim() };
+  const req = { name: "Напишите фамилию и имя", grade: "Выберите класс", mode: "Выберите вариант", biz: "Придумайте название", what: "Опишите, что будете продавать", cat: "Выберите категорию", contact: "Оставьте телефон или Telegram" };
+  let first = null;
+  for (const k in req) { const bad = !d[k]; err(k, bad ? req[k] : ""); if (bad && !first) first = k; }
+  if (first) { (f.querySelector(`#${first}`) || f.querySelector(`[data-for="${first}"]`)).scrollIntoView({ behavior: "smooth", block: "center" }); return; }
+  const body = new URLSearchParams();
+  for (const k in E) { if (k === "need") d.need.forEach((v) => body.append(E.need, v)); else if (d[k]) body.append(E[k], d[k]); }
+  $("go").disabled = true; $("go").textContent = "Отправляем…"; $("neterr").textContent = "";
+  try {
+    await fetch(`https://docs.google.com/forms/d/e/${FORM}/formResponse`, { method: "POST", mode: "no-cors", body });
+    try { localStorage.removeItem(KEY); } catch (x) {}
+    $("card").innerHTML = `<div class="done">${document.querySelector(".sun").outerHTML}<h2>Заявка принята!</h2><p></p><div class="row"><button class="ghost" id="share">Скопировать ссылку для друзей</button><button class="ghost" onclick="location.reload()">Подать ещё одну заявку</button></div><ul class="tips"><li>Придумайте вывеску с названием и ценами</li><li>Подготовьте сдачу и пакеты</li><li>Приходите заранее, чтобы успеть разложить площадку</li></ul></div>`;
+    $("share").onclick = async () => { try { await navigator.clipboard.writeText(location.href.split("#")[0]); $("share").textContent = "Ссылка скопирована ✓"; } catch (x) { $("share").textContent = location.href.split("#")[0]; } };
+    $("card").querySelector("p").textContent = `«${d.biz}» — ждём вас на ярмарке 18 декабря в 12:00. Готовьте товар и яркую площадку!`;
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  } catch (x) {
+    $("go").disabled = false; $("go").textContent = "Отправить заявку"; $("neterr").textContent = "Не получилось отправить — проверьте интернет и попробуйте ещё раз.";
+  }
+});
+}
+</script></body></html>
